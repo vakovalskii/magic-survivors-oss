@@ -1,21 +1,24 @@
-MIT License
-
+Magic Survivors
 Copyright (c) 2026 vakovalskii
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+All rights reserved for new original material by vakovalskii first
+published after commit db6fc37b2015fe6cbdf7b90b5cf7c788ab1e1ed2,
+unless expressly licensed otherwise. This notice grants no license
+to use, copy, modify, distribute or sublicense that new material.
+Rights provided by applicable law and the terms of the hosting
+platform are unaffected.
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
+Earlier releases
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
+Code previously distributed under the MIT License, including the
+contributions in commit db6fc37b2015fe6cbdf7b90b5cf7c788ab1e1ed2
+and its history, remains available under that license. The original
+copyright and permission notice is reproduced in LICENSE-MIT.
+Those terms continue to apply to that code wherever it appears here.
+
+Third-party materials
+
+Third-party code, artwork, music, fonts and other assets remain
+subject to their respective terms. See CREDITS.md and the notices
+distributed with those materials. Nothing in this notice changes
+previously granted permissions or the rights of other authors.
